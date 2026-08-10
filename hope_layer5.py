@@ -277,3 +277,4 @@ if __name__ == "__main__":
     print("📊 System Status Report:")
     status = hope.get_status()
     print(json.dumps(status, indent=2))
+    print (recode system)
